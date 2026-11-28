@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-library.github.io/#repo-02_vol_07_amr_software_architecture_and_development)
+- [Statera Library Portal](https://statera-library.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # Statera Working Group — Physical AI Knowledge Initiative
 
 
